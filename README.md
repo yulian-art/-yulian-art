@@ -25,19 +25,19 @@
 </p>
 <p align="center">
   <!-- 连续打卡 -->
-  <img src="https://streak-stats.demolab.com/?user=julien-art&theme=dark&hide_border=true&background=0D0D0D&stroke=FF69B4&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4&sideLabels=FFB6C1&dates=FFB6C1" />
+  <img src="https://streak-stats.demolab.com/?user=yulian-art&theme=dark&hide_border=true&background=0D0D0D&stroke=FF69B4&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4&sideLabels=FFB6C1&dates=FFB6C1" />
 </p>
 
 
 <p align="center">
   <!-- 综合统计 + 语言占比 并排 -->
-  <img height="170" src="https://grs-stats.vercel.app/api?username=julien-art&show_icons=true&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=FF69B4&icon_color=FF69B4&text_color=FFB6C1&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://grs-stats.vercel.app/api/top-langs/?username=julien-art&layout=compact&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=FF69B4&text_color=FFB6C1&langs_count=10" />
+  <img height="170" src="https://grs-stats.vercel.app/api?username=yulian-art&show_icons=true&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=FF69B4&icon_color=FF69B4&text_color=FFB6C1&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://grs-stats.vercel.app/api/top-langs/?username=yulian-art&layout=compact&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=FF69B4&text_color=FFB6C1&langs_count=10" />
 </p>
 
 <p align="center">
   <!-- 活动图 -->
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=julien-art&theme=github-dark&hide_border=true&bg_color=0D0D0D&color=FF69B4&line=FF69B4&point=FFB6C1" />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yulian-art&theme=github-dark&hide_border=true&bg_color=0D0D0D&color=FF69B4&line=FF69B4&point=FFB6C1" />
 </p>
 
 
